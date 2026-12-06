@@ -17,7 +17,7 @@ Install [Terraform >= 1.16.0](https://developer.hashicorp.com/terraform/install)
 |---|---|
 | Terraform CLI | `Terraform v1.16.4` initially; `Terraform v1.17.2` in the final Homebrew run; both `on darwin_arm64` |
 | tfpolicy CLI (`tfpolicy version`) | `0.5.0` |
-| Go (source builds only) | `go version go1.27.4 darwin/arm64`; module requires Go >= 1.27.1 |
+| Go (source builds only) | `go version go1.27.4 darwin/arm64`; module requires Go >= 1.27.4 |
 | Policy-plugin framework | `github.com/hashicorp/terraform-policy-plugin-framework v0.1.1` |
 | Real provider schema | `registry.terraform.io/we-work-in-the-cloud/nullcloud` **0.6.0**, acquired by tfpolicy from the published provider |
 | Release packaging | GoReleaser 2, unpinned. CI uses the action default `~> v2` |
@@ -66,7 +66,7 @@ On Windows, extract `nullcloud-policy.exe` instead and set the CRN policy's plug
 
 ## Alternative: build from source
 
-From `examples/policy/`, using Go >= 1.27.1:
+From `examples/policy/`, using Go >= 1.27.4:
 
 ```sh
 cd plugins/src/nullcloud
